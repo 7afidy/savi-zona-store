@@ -15,7 +15,7 @@ A live e-commerce store for the Spanish market, built on **Shopify** with custom
 
 ## Screenshots
 
-![Homepage hero](https://cdn.shopify.com/s/files/1/0610/2407/5822/files/sz-github-screenshot-home.jpg?v=1798026258)
+![Homepage hero](https://cdn.shopify.com/s/files/1/0610/2407/5822/files/sz-github-screenshot-home-v2.jpg?v=1798026513)
 
 ![Featured product section](https://cdn.shopify.com/s/files/1/0610/2407/5822/files/sz-github-screenshot-product-section.jpg?v=1798026258)
 
