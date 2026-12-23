@@ -19,7 +19,7 @@ A live e-commerce store for the Spanish market, built on **Shopify** with custom
 
 ![Featured product section](https://cdn.shopify.com/s/files/1/0610/2407/5822/files/sz-github-screenshot-product-section.jpg?v=1798026258)
 
-![Product page](https://cdn.shopify.com/s/files/1/0610/2407/5822/files/sz-github-screenshot-product-page.jpg?v=1798026258)
+![Product page](https://cdn.shopify.com/s/files/1/0610/2407/5822/files/sz-github-screenshot-product-page-v2.jpg?v=1798026907)
 
 ![Cash-on-delivery order form with quantity bundles](https://cdn.shopify.com/s/files/1/0610/2407/5822/files/sz-github-screenshot-cod-form.jpg?v=1798026258)
 
